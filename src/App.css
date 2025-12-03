@@ -1,38 +1,126 @@
-.App {
-  text-align: center;
+:root {
+  --academy-blue: #6ca6cd;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: "Montserrat", sans-serif, "Raleway";
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.navbar-brand {
+  font-weight: 800;
+  color: var(--academy-blue) !important;
+}
+.nav-link {
+  color: rgba(0, 0, 0, 0.7) !important;
+}
+.nav-link.active {
+  border-bottom: 3px solid rgba(106, 163, 214, 0.6);
+  padding-bottom: 0.6rem;
+}
+
+.hero {
+  height: 520px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.hero-content {
+  position: relative;
+  color: #fff;
+}
+.hello {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 2.2rem;
+  font-family: "Raleway";
+  color: #fcfcfc;
+}
+.display {
+  font-size: 4.2rem;
+  font-weight: 800;
+  color: #fcfcfc;
+  margin: 0 0 1rem;
+  width: 695px;
+  font-family: Raleway;
+}
+.academy {
+  color: var(--academy-blue);
+}
+.subtitle {
+  color: #fff;
+  opacity: 0.95;
+  font-size: 1.05rem;
+}
+.about-section h2 {
+  font-size: 2.3rem;
+  line-height: 1.2;
+  color: #1c1c1c;
+}
+.about-section p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.7;
+}
+.mission-section {
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 80px 20px;
+}
+.mission-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+.mission-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #6ca6cd;
+}
+.mission-section p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.team-section h2 {
+  font-size: 2.2rem;
+}
+.team-section img {
+  max-width: 250px;
+}
+.team-section a {
+  font-size: 1.3rem;
+  color: #0d6efd;
+  transition: 0.3s;
+}
+.team-section a:hover {
+  color: #0a58ca;
+}
+
+@media (max-width: 992px) {
+  .display {
+    font-size: 3rem;
+    width: 595px;
+  }
+  .hero {
+    height: 460px;
   }
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+@media (max-width: 768px) {
+  .hero {
+    height: 420px;
   }
-  to {
-    transform: rotate(360deg);
+  .display {
+    font-size: 2.2rem;
+    width: 295px;
+  }
+  .hero-content {
+    padding-left: 1rem;
   }
 }
